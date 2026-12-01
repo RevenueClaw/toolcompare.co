@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Amazon OneLink -- auto-redirect international visitors to their local store -->
+    <div id="amzn-assoc-ad"></div>
+    <script async src="//z-na.amazon-adsystem.com/widgets/onejs?MarketPlace=US"></script>
+
+    <title>Methodology — How We Evaluate & Verify Live Pricing | Tool Compare</title>
+    <meta name="description" content="How Tool Compare verifies live pricing (SHA-256 change detection), scores tools, and stays editorially independent">
+    <meta name="keywords" content="">
+        <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
+    
+    <link rel="stylesheet" href="/style.css?v=20261122b">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://toolcompare.co/#org",
+      "name": "Tool Compare",
+      "url": "https://toolcompare.co/",
+      "description": "Honest reviews of the tools that actually save you time"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://toolcompare.co/#website",
+      "url": "https://toolcompare.co/",
+      "name": "Tool Compare",
+      "publisher": {
+        "@id": "https://toolcompare.co/#org"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Software & SaaS Comparisons, Reviews and Best-Of Rankings",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://toolcompare.co/comparisons/",
+          "name": "Head-to-head tool comparisons"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://toolcompare.co/reviews/",
+          "name": "Hands-on tool reviews"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://toolcompare.co/best-of/",
+          "name": "Best-of rankings and buying guides"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="site-toolcompare page-standalone">
+    <header class="site-header">
+        <div class="container">
+            <a href="/" class="logo">
+                <span class="logo-icon">T</span>
+                Tool Compare
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation" onclick="this.nextElementSibling.classList.toggle('open')">
+                <span></span><span></span><span></span>
+            </button>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/comparisons/">Comparisons</a>
+                <a href="/reviews/">Reviews</a>
+                <a href="/best-of/">Best Of</a>
+                <a href="/about/">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="standalone-page">
+    <h1>Methodology — How We Evaluate & Verify Live Pricing</h1>
+    
+    <p><em>How Tool Compare evaluates software and keeps pricing accurate. Last updated December 2026. This methodology applies across every Shayne's AI Lab comparison site.</em></p>
+    <h2>1. Live pricing verification (SHA-256 change detection)</h2>
+    <ul>
+        <li>Every figure in a pricing table comes from the vendor's official public pricing page on a recorded verification date — never from memory, resellers, or generated text.</li>
+        <li>Monitored vendor pages are fingerprinted: page text is normalized (HTML and boilerplate stripped, whitespace collapsed) and hashed with <strong>SHA-256</strong>. When the hash changes, the page is re-read and the comparison is updated; when it doesn't, nothing has moved — no silent stale prices in between.</li>
+        <li>Comparison tables carry a verification label, and annual-vs-monthly math is shown wherever the vendor publishes both.</li>
+    </ul>
+    <h2>2. Benchmark criteria</h2>
+    <p>Tools are tested in a real account against a fixed rubric:</p>
+    <ul>
+        <li><strong>Capability — 40%</strong> — does it do the core job well in production-like use, not in a demo?</li>
+        <li><strong>Value — 25%</strong> — what a typical team actually pays at the plan tier it lands on, including renewal traps.</li>
+        <li><strong>Usability — 20%</strong> — setup friction, admin burden, time to first result.</li>
+        <li><strong>Ecosystem — 15%</strong> — integrations, data export, lock-in risk.</li>
+    </ul>
+    <h2>3. Editorial independence</h2>
+    <ul>
+        <li>Rankings are set by the rubric before affiliate relationships are considered; commission rates never influence position, and no slot is for sale.</li>
+        <li>Outbound links route through disclosed affiliate programs (Impact.com, CJ Affiliate, Amazon Associates) and the footer of every page says so.</li>
+        <li>Corrections: email <a href="mailto:hello@toolcompare.co">hello@toolcompare.co</a> — material fixes are dated and noted on the article.</li>
+    </ul>
+    <h2>4. Update cadence</h2>
+    <p>Published comparisons are revisited at least quarterly and immediately whenever the change watcher flags a price, plan, or feature shift.</p>
+
+</article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="newsletter-signup">
+                <h3>Get the Best Tools Delivered</h3>
+                <p>Weekly roundup of the top SaaS deals, new reviews, and exclusive comparisons. No spam, ever.</p>
+                <form class="signup-form" onsubmit="return nlSub(event)">
+                    <input type="email" name="email" placeholder="your@email.com" required>
+                    <input type="hidden" name="site" value="toolcompare">
+                    <button type="submit">Subscribe</button>
+                    <span class="nl-msg" id="nl-msg" style="margin-left:10px;font-size:0.9em"></span>
+                </form>
+                <script>
+                function nlSub(e) {
+                    e.preventDefault();
+                    var f = e.target, msg = document.getElementById('nl-msg');
+                    var d = new FormData(f);
+                    d.set('site', f.querySelector('input[name=site]').value);
+                    fetch('https://chipradar.io/api/affiliate/subscribe', { method: 'POST', body: d })
+                        .then(function(r) { return r.json(); })
+                        .then(function(j) {
+                            msg.textContent = j.success ? 'Subscribed! Watch your inbox.' : 'Something went wrong - please try again later.';
+                            if (j.success) { f.querySelector('button').disabled = true; }
+                        })
+                        .catch(function() { msg.textContent = 'Something went wrong - please try again later.'; });
+                    return false;
+                }
+                </script>
+            </div>
+            <div class="footer-nav">
+                <a href="/">Home</a>
+                <a href="/comparisons/">Comparisons</a>
+                <a href="/reviews/">Reviews</a>
+                <a href="/best-of/">Best Of</a>
+                <a href="/about/">About</a>
+                <a href="/press/">Press</a>
+                <a href="/methodology/">Methodology</a>
+                <a href="/privacy/">Privacy</a>
+                <a href="/contact/">Contact</a>
+            </div>
+            <p class="disclosure">Some links on this site are affiliate links. We may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Amazon pricing is not included in price tracking/graph. We do not issue alerts for any products through Amazon.</p>
+            <p class="copyright">&copy; 2026 Tool Compare. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

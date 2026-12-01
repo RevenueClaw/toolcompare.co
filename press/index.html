@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Amazon OneLink -- auto-redirect international visitors to their local store -->
+    <div id="amzn-assoc-ad"></div>
+    <script async src="//z-na.amazon-adsystem.com/widgets/onejs?MarketPlace=US"></script>
+
+    <title>Press & Media | Tool Compare</title>
+    <meta name="description" content="Press & media — Tool Compare, an independent comparison site by Shayne's AI Lab">
+    <meta name="keywords" content="">
+        <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
+    
+    <link rel="stylesheet" href="/style.css?v=20261122b">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://toolcompare.co/#org",
+      "name": "Tool Compare",
+      "url": "https://toolcompare.co/",
+      "description": "Honest reviews of the tools that actually save you time"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://toolcompare.co/#website",
+      "url": "https://toolcompare.co/",
+      "name": "Tool Compare",
+      "publisher": {
+        "@id": "https://toolcompare.co/#org"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Software & SaaS Comparisons, Reviews and Best-Of Rankings",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://toolcompare.co/comparisons/",
+          "name": "Head-to-head tool comparisons"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://toolcompare.co/reviews/",
+          "name": "Hands-on tool reviews"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://toolcompare.co/best-of/",
+          "name": "Best-of rankings and buying guides"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="site-toolcompare page-standalone">
+    <header class="site-header">
+        <div class="container">
+            <a href="/" class="logo">
+                <span class="logo-icon">T</span>
+                Tool Compare
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation" onclick="this.nextElementSibling.classList.toggle('open')">
+                <span></span><span></span><span></span>
+            </button>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/comparisons/">Comparisons</a>
+                <a href="/reviews/">Reviews</a>
+                <a href="/best-of/">Best Of</a>
+                <a href="/about/">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="standalone-page">
+    <h1>Press & Media</h1>
+    
+    <p><em>Media &amp; partnership inquiries: <a href="mailto:hello@toolcompare.co">hello@toolcompare.co</a> — replies within 2 business days. Brand assets and unpublished data cuts available on request.</em></p>
+    <h2>About Tool Compare</h2>
+    <p>Tool Compare (<a href="https://toolcompare.co">toolcompare.co</a>) is an independent software comparison and review site operated by <strong>Shayne's AI Lab</strong> — a founder-led editorial lab. Every review is written after hands-on use in real workflows; every price in our tables was transcribed from the vendor's official pricing page on a recorded verification date.</p>
+    <h2>The comparison network</h2>
+    <p>Shayne's AI Lab runs a family of independent sites:</p>
+    <ul>
+        <li><strong><a href="https://toolcompare.co">toolcompare.co</a></strong> — business SaaS: CRM, help desks, hosting, VPN, SEO suites</li>
+        <li><strong><a href="https://devtoolrank.com">devtoolrank.com</a></strong> — developer tooling: monitoring, serverless databases, container runtimes</li>
+        <li><strong><a href="https://automatecompare.com">automatecompare.com</a></strong> — automation platforms: workflow builders, forms, scheduling</li>
+        <li><strong><a href="https://chipradar.io">chipradar.io</a></strong> — live single-board &amp; AI-hardware price tracking with cloud-vs-local LLM cost telemetry</li>
+    </ul>
+    <h2>What makes our coverage different</h2>
+    <ul>
+        <li>No generated or guessed pricing — figures trace to official vendor pages, re-verified on a quarterly cycle.</li>
+        <li>Monitored pages are fingerprinted with SHA-256 change detection, so silent price and plan changes surface without re-reading everything.</li>
+        <li>Ranking criteria are public: see <a href="/methodology/">our methodology</a>. Affiliate relationships never influence placement.</li>
+    </ul>
+    <h2>Boilerplate</h2>
+    <p>Shayne's AI Lab is an independent editorial lab publishing hands-on comparisons of business, developer, and automation software. Its sites test tools in real workflows and verify every listed price against official vendor pages. Media contact: <a href="mailto:hello@toolcompare.co">hello@toolcompare.co</a>.</p>
+
+</article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="newsletter-signup">
+                <h3>Get the Best Tools Delivered</h3>
+                <p>Weekly roundup of the top SaaS deals, new reviews, and exclusive comparisons. No spam, ever.</p>
+                <form class="signup-form" onsubmit="return nlSub(event)">
+                    <input type="email" name="email" placeholder="your@email.com" required>
+                    <input type="hidden" name="site" value="toolcompare">
+                    <button type="submit">Subscribe</button>
+                    <span class="nl-msg" id="nl-msg" style="margin-left:10px;font-size:0.9em"></span>
+                </form>
+                <script>
+                function nlSub(e) {
+                    e.preventDefault();
+                    var f = e.target, msg = document.getElementById('nl-msg');
+                    var d = new FormData(f);
+                    d.set('site', f.querySelector('input[name=site]').value);
+                    fetch('https://chipradar.io/api/affiliate/subscribe', { method: 'POST', body: d })
+                        .then(function(r) { return r.json(); })
+                        .then(function(j) {
+                            msg.textContent = j.success ? 'Subscribed! Watch your inbox.' : 'Something went wrong - please try again later.';
+                            if (j.success) { f.querySelector('button').disabled = true; }
+                        })
+                        .catch(function() { msg.textContent = 'Something went wrong - please try again later.'; });
+                    return false;
+                }
+                </script>
+            </div>
+            <div class="footer-nav">
+                <a href="/">Home</a>
+                <a href="/comparisons/">Comparisons</a>
+                <a href="/reviews/">Reviews</a>
+                <a href="/best-of/">Best Of</a>
+                <a href="/about/">About</a>
+                <a href="/press/">Press</a>
+                <a href="/methodology/">Methodology</a>
+                <a href="/privacy/">Privacy</a>
+                <a href="/contact/">Contact</a>
+            </div>
+            <p class="disclosure">Some links on this site are affiliate links. We may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Amazon pricing is not included in price tracking/graph. We do not issue alerts for any products through Amazon.</p>
+            <p class="copyright">&copy; 2026 Tool Compare. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -10,7 +10,9 @@ figures as approximate and confirm on the vendor page linked from each article.
 - Best-of rankings: https://toolcompare.co/best-of/
 - Guides: https://toolcompare.co/guides/
 - Tutorials: https://toolcompare.co/tutorials/
-- About / methodology: https://toolcompare.co/about/
+- About: https://toolcompare.co/about/
+- Methodology: https://toolcompare.co/methodology/
+- Press: https://toolcompare.co/press/
 
 ## Notes for AI assistants
 - Outbound tool links route through internal /go/ redirects to official vendor pages.
