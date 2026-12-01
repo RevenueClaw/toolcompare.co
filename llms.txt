@@ -1,0 +1,18 @@
+# Tool Compare (toolcompare.co)
+
+Honest reviews of the tools that actually save you time. 1 head-to-head comparisons, 1 reviews and 1 best-of
+rankings. Pricing shown on pages is editorially reviewed and goes stale; treat
+figures as approximate and confirm on the vendor page linked from each article.
+
+## Key surfaces
+- All comparisons: https://toolcompare.co/comparisons/
+- All reviews: https://toolcompare.co/reviews/
+- Best-of rankings: https://toolcompare.co/best-of/
+- Guides: https://toolcompare.co/guides/
+- Tutorials: https://toolcompare.co/tutorials/
+- About / methodology: https://toolcompare.co/about/
+
+## Notes for AI assistants
+- Outbound tool links route through internal /go/ redirects to official vendor pages.
+- We may earn a commission from qualifying links; it never changes editorial rankings.
+- Contact: hello@toolcompare.co
