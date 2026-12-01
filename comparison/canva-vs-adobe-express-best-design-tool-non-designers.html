@@ -173,6 +173,39 @@
 </div>
             <p><em>When you buy through links on our site, we may earn a commission.</em></p>
 <div class="verdict-table-wrap"><table class="price-table verdict-table"><thead><tr><th></th><th>Canva Pro</th><th>Adobe Express Premium</th></tr></thead><tbody><tr><td>Entry price/mo</td><td>$15.00</td><td>$9.99</td></tr><tr><td>Renewal price/mo</td><td>—</td><td>—</td></tr><tr><td>True 24-month cost</td><td>$360.00*</td><td>$239.76*</td></tr><tr><td>Our verdict</td><td colspan="2">—</td></tr></tbody></table><p style="font-size:0.85em;color:#64748b;margin:6px 0 0">True 24-month cost = first 12 months at the entry rate, then 12 months at the renewal rate. * Renewal rate not published at time of writing — total shown at entry rate.</p></div>
+<div class="rc-calc" id="rcalc-comparison-canva-vs-adobe-express-best-design-to" style="border:1px solid #e2e8f0;border-radius:10px;padding:18px 20px;margin:24px 0;max-width:520px;background:#f8fafc">
+<h3 style="margin-top:0">True 2-Year Cost Calculator</h3>
+<style>
+ #rcalc-comparison-canva-vs-adobe-express-best-design-to label{display:block;font-size:.88em;margin:10px 0 3px;color:#334155}
+ #rcalc-comparison-canva-vs-adobe-express-best-design-to input{width:130px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:6px;font-size:1em}
+ #rcalc-comparison-canva-vs-adobe-express-best-design-to .rc-calc-out{margin-top:12px;padding:12px;border-radius:8px;background:#fff;border:1px dashed #cbd5e1}
+</style>
+<label for="rcalc-comparison-canva-vs-adobe-express-best-design-to-entry">Entry price ($/mo)</label>
+<input type="number" id="rcalc-comparison-canva-vs-adobe-express-best-design-to-entry" min="0" step="0.01" inputmode="decimal">
+<label for="rcalc-comparison-canva-vs-adobe-express-best-design-to-renewal">Renewal price ($/mo)</label>
+<input type="number" id="rcalc-comparison-canva-vs-adobe-express-best-design-to-renewal" min="0" step="0.01" inputmode="decimal">
+<label for="rcalc-comparison-canva-vs-adobe-express-best-design-to-term">Term (months)</label>
+<input type="number" id="rcalc-comparison-canva-vs-adobe-express-best-design-to-term" min="1" max="60" value="24">
+<button type="button" id="rcalc-comparison-canva-vs-adobe-express-best-design-to-btn" style="display:block;margin-top:12px;padding:8px 16px;border:0;border-radius:6px;background:#2563eb;color:#fff;font-size:1em;cursor:pointer">Calculate</button>
+<div class="rc-calc-out" id="rcalc-comparison-canva-vs-adobe-express-best-design-to-out" aria-live="polite">Enter your numbers, then Calculate.</div>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var e=$('rcalc-comparison-canva-vs-adobe-express-best-design-to-entry'),r=$('rcalc-comparison-canva-vs-adobe-express-best-design-to-renewal'),t=$('rcalc-comparison-canva-vs-adobe-express-best-design-to-term'),o=$('rcalc-comparison-canva-vs-adobe-express-best-design-to-out'),b=$('rcalc-comparison-canva-vs-adobe-express-best-design-to-btn');
+function money(n){return '$'+n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+function calc(){
+var ev=parseFloat(e.value),rv=parseFloat(r.value),tm=parseInt(t.value,10);
+if(!(ev>=0)||!(rv>=0)||!(tm>0)){o.textContent='Enter an entry price, a renewal price and a term in months.';return}
+var mE=Math.min(tm,12),mR=Math.max(tm-12,0);
+var total=ev*mE+rv*mR,eff=total/tm;
+o.innerHTML='<strong>'+money(total)+'</strong> true '+tm+'-month cost<br>Effective <strong>'+money(eff)+'/mo</strong><br><small>First 12 months at the entry rate, remaining '+mR+' months at the renewal rate.</small>';
+}
+if(b){b.addEventListener('click',calc)}
+[e,r,t].forEach(function(x){x.addEventListener('input',calc)});
+})();
+</script>
+</div>
 <aside class="deal-card"><div class="deal-kicker"><span class="deal-pick">Top Pick</span></div><h4 class="deal-name">Adobe Express Premium</h4><ul class="deal-facts"><li>Entry price (listed): <b>$9.99/mo</b></li><li>Renewal rate varies by promo — confirm at checkout</li></ul></aside>
 <h2 id="canva-vs-adobe-express-best-design-tool-for-non-designers-in-2026"><a href="https://www.canva.com/affiliates/" rel="nofollow sponsored">Canva</a> vs Adobe Express: Best Design Tool for Non-Designers in 2026</h2>
 <p>You need an Instagram carousel by Thursday. Or a one-page event flyer. Or a product thumbnail that doesn't look like it was made in PowerPoint at 11 p.m.</p>

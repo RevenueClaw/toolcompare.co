@@ -124,6 +124,39 @@
     <a href="https://toolcompare.co/#deals" class="cta-btn">Compare Prices →</a>
 </div>
             <p><em>When you buy through links on our site, we may earn a commission.</em></p>
+<div class="rc-calc" id="rcalc-review-runway-review-2026-ai-video-generation-pl" style="border:1px solid #e2e8f0;border-radius:10px;padding:18px 20px;margin:24px 0;max-width:520px;background:#f8fafc">
+<h3 style="margin-top:0">True 2-Year Cost Calculator</h3>
+<style>
+ #rcalc-review-runway-review-2026-ai-video-generation-pl label{display:block;font-size:.88em;margin:10px 0 3px;color:#334155}
+ #rcalc-review-runway-review-2026-ai-video-generation-pl input{width:130px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:6px;font-size:1em}
+ #rcalc-review-runway-review-2026-ai-video-generation-pl .rc-calc-out{margin-top:12px;padding:12px;border-radius:8px;background:#fff;border:1px dashed #cbd5e1}
+</style>
+<label for="rcalc-review-runway-review-2026-ai-video-generation-pl-entry">Entry price ($/mo)</label>
+<input type="number" id="rcalc-review-runway-review-2026-ai-video-generation-pl-entry" min="0" step="0.01" inputmode="decimal">
+<label for="rcalc-review-runway-review-2026-ai-video-generation-pl-renewal">Renewal price ($/mo)</label>
+<input type="number" id="rcalc-review-runway-review-2026-ai-video-generation-pl-renewal" min="0" step="0.01" inputmode="decimal">
+<label for="rcalc-review-runway-review-2026-ai-video-generation-pl-term">Term (months)</label>
+<input type="number" id="rcalc-review-runway-review-2026-ai-video-generation-pl-term" min="1" max="60" value="24">
+<button type="button" id="rcalc-review-runway-review-2026-ai-video-generation-pl-btn" style="display:block;margin-top:12px;padding:8px 16px;border:0;border-radius:6px;background:#2563eb;color:#fff;font-size:1em;cursor:pointer">Calculate</button>
+<div class="rc-calc-out" id="rcalc-review-runway-review-2026-ai-video-generation-pl-out" aria-live="polite">Enter your numbers, then Calculate.</div>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var e=$('rcalc-review-runway-review-2026-ai-video-generation-pl-entry'),r=$('rcalc-review-runway-review-2026-ai-video-generation-pl-renewal'),t=$('rcalc-review-runway-review-2026-ai-video-generation-pl-term'),o=$('rcalc-review-runway-review-2026-ai-video-generation-pl-out'),b=$('rcalc-review-runway-review-2026-ai-video-generation-pl-btn');
+function money(n){return '$'+n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+function calc(){
+var ev=parseFloat(e.value),rv=parseFloat(r.value),tm=parseInt(t.value,10);
+if(!(ev>=0)||!(rv>=0)||!(tm>0)){o.textContent='Enter an entry price, a renewal price and a term in months.';return}
+var mE=Math.min(tm,12),mR=Math.max(tm-12,0);
+var total=ev*mE+rv*mR,eff=total/tm;
+o.innerHTML='<strong>'+money(total)+'</strong> true '+tm+'-month cost<br>Effective <strong>'+money(eff)+'/mo</strong><br><small>First 12 months at the entry rate, remaining '+mR+' months at the renewal rate.</small>';
+}
+if(b){b.addEventListener('click',calc)}
+[e,r,t].forEach(function(x){x.addEventListener('input',calc)});
+})();
+</script>
+</div>
 <h2 id="runway-review-2026-ai-video-generation-platform-complete-walkthrough"><a href="https://runwayml.com/?via=revenueclaw" rel="nofollow sponsored">Runway</a> Review 2026: AI Video Generation Platform Complete Walkthrough</h2>
 <p><a href="https://runwayml.com/?via=revenueclaw" rel="nofollow sponsored">Runway</a> has been at this longer than almost anyone. The company started building AI video tools back in 2018, years before "text to video" became a phrase people typed into Google. That head start shows up in the product — not always in raw clip quality, but in the sheer number of things you can <em>do</em> to a clip once it exists.</p>
 <p>Picking between more than one generator? Our <a href="/best_of/10-best-ai-video-generators-content-creators" rel="nofollow sponsored">10 best AI video generators</a> roundup compares price-to-output across all the top tools.</p>
