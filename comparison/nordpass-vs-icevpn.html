@@ -205,8 +205,9 @@
 </ul>
 <p>One protects your <em>accounts</em>. The other protects your <em>connection</em>. Let's break down what each one actually does in 2027, what they cost, and where each one falls short.</p>
 <hr>
-<div class="verdict-table-wrap"><table class="price-table verdict-table"><thead><tr><th></th><th>NordPass</th><th>IceVPN</th></tr></thead><tbody><tr><td>Entry price/mo</td><td>$1.49</td><td>$2.99</td></tr><tr><td>Renewal price/mo</td><td>—</td><td>—</td></tr><tr><td>True 24-month cost</td><td>$35.76*</td><td>$71.76*</td></tr><tr><td>Our verdict</td><td colspan="2">—</td></tr></tbody></table><p style="font-size:0.85em;color:#64748b;margin:6px 0 0">True 24-month cost = first 12 months at the entry rate, then 12 months at the renewal rate. * Renewal rate not published at time of writing — total shown at entry rate.</p></div>
+<div class="verdict-table-wrap"><table class="price-table verdict-table"><thead><tr><th></th><th>NordPass</th><th>IceVPN</th></tr></thead><tbody><tr><td>Entry price/mo</td><td>$1.49</td><td>$2.99</td></tr><tr><td>Renewal price/mo</td><td>—</td><td>—</td></tr><tr><td>True 24-month cost</td><td>$35.76*</td><td>$71.76*</td></tr><tr><td>Our verdict</td><td colspan="2">—</td></tr><tr><td>Promo / extended trial</td><td><span class="promo-slot promo-reserved" data-program="NordPass" title="NordPass promo / extended-trial slot — reserved">Extended-trial slot reserved</span></td><td><span class="promo-slot promo-na" title="No promo slot published for this tool">&mdash;</span></td></tr></tbody></table><p style="font-size:0.85em;color:#64748b;margin:6px 0 0">True 24-month cost = first 12 months at the entry rate, then 12 months at the renewal rate. * Renewal rate not published at time of writing — total shown at entry rate.</p></div>
 <h2 id="what-nordpass-actually-does">What <a href="https://www.jdoqocy.com/click-101934431-17262576-1773780356000?sid1=toolcompare&sid2=nordpassvsicevpn" rel="nofollow sponsored">NordPass</a> Actually Does</h2>
+<div class="inbody-network" style="margin:22px 0;padding:14px 16px;border:1px solid #e2e8f0;border-left:3px solid #6366f1;border-radius:8px;background:#f8fafc;font-size:0.95em"><strong>🔗 Also in our network:</strong> <a href="https://devtoolrank.com/comparisons/" rel="noopener">DevToolRank.com</a> <span style="opacity:.7">(developer tool rankings)</span> &middot; <a href="https://automatecompare.com/comparisons/" rel="noopener">AutomateCompare.com</a> <span style="opacity:.7">(automation &amp; workflow tools)</span></div>
 <p>NordPass is built around one job: making sure you never reuse a weak password again. That sounds simple, but credential stuffing — where attackers take leaked email/password combos and try them everywhere — remains one of the most common ways small businesses and freelancers get compromised.</p>
 <h3 id="core-features">Core features</h3>
 <p><strong>Password storage and autofill.</strong> NordPass uses XChaCha20 encryption, which is a genuinely modern choice (many competitors still rely on AES-256 — fine, but XChaCha20 performs better on devices without hardware acceleration). Your vault syncs across unlimited devices even on the free tier, which is more generous than some rivals.</p>
@@ -424,6 +425,42 @@ new IntersectionObserver(function(es){es.forEach(function(en){b.classList.toggle
     </div>
 </aside>
 </article>
+        <div class="ai-briefing-capture" style="border:1px solid #2a2a35;border-radius:12px;padding:20px;max-width:520px;margin:28px auto 8px;background:#0f0f14;color:#e8e8ef;">
+  <h3 style="margin:0 0 6px;font-size:18px;">📡 Weekly AI &amp; Compute Briefing</h3>
+  <p style="margin:0 0 12px;font-size:14px;color:#a8a8b8;">
+    Real inference telemetry every Monday: sustained tok/s movers, true $/1M output cost
+    (hidden thinking tokens included), and the hardware deals actually worth buying.
+    No hype, no invented numbers &mdash; unsubscribe anytime.
+  </p>
+  <form id="ai-briefing-form" onsubmit="return aiBriefingSubmit(event)">
+    <input type="hidden" name="site" value="briefing-toolcompare">
+    <!-- honeypot: keep off-screen, humans never fill it -->
+    <input type="text" name="company_website" value="" tabindex="-1" autocomplete="off"
+           style="position:absolute;left:-9999px;" aria-hidden="true">
+    <input type="email" name="email" required placeholder="you@example.com"
+           style="width:100%;padding:10px;border-radius:8px;border:1px solid #3a3a48;background:#15151d;color:#e8e8ef;margin-bottom:10px;box-sizing:border-box;">
+    <button type="submit" style="width:100%;padding:10px;border:0;border-radius:8px;background:#00c2d8;color:#04121a;font-weight:600;cursor:pointer;">
+      Get the Monday briefing
+    </button>
+    <span id="ai-briefing-msg" style="display:block;margin-top:8px;font-size:13px;"></span>
+  </form>
+</div>
+<script>
+function aiBriefingSubmit(e) {
+  e.preventDefault();
+  var f = e.target, msg = f.querySelector('#ai-briefing-msg');
+  var fd = new FormData(f);   // FormData carries the honeypot field; server treats absence as human
+  fetch('https://chipradar.io/api/affiliate/subscribe', {method: 'POST', body: fd})
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      msg.textContent = d.success ? '✓ You're on the list — see you Monday.' : (d.message || 'Signup failed, try again.');
+      msg.style.color = d.success ? '#39d98a' : '#ff7a7a';
+      if (d.success) { f.reset(); document.cookie = 'ai_briefing_subscribed=1; max-age=31536000; path=/'; }
+    })
+    .catch(function(){ msg.textContent = 'Network error — please retry.'; msg.style.color = '#ff7a7a'; });
+  return false;
+}
+</script>
     </main>
 
     <footer class="site-footer">

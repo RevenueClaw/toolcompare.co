@@ -243,6 +243,7 @@
 <p><strong>The short version:</strong> If your work starts with collecting information (leads, applications, payments, registrations), <a href="https://www.jotform.com/pricing/?partner=revenueclaw" rel="nofollow sponsored">Jotform</a> wins. If your work is managing tasks and projects after that information arrives, ClickUp wins. Most businesses that try to force one tool to do both jobs end up frustrated. Details below.</p>
 <div class="verdict-table-wrap"><table class="price-table verdict-table"><thead><tr><th></th><th>Entry paid tier</th><th>Mid tier</th></tr></thead><tbody><tr><td>Entry price/mo</td><td>$34.00</td><td>$39.00</td></tr><tr><td>Renewal price/mo</td><td>—</td><td>—</td></tr><tr><td>True 24-month cost</td><td>$816.00*</td><td>$936.00*</td></tr><tr><td>Our verdict</td><td colspan="2">—</td></tr></tbody></table><p style="font-size:0.85em;color:#64748b;margin:6px 0 0">True 24-month cost = first 12 months at the entry rate, then 12 months at the renewal rate. * Renewal rate not published at time of writing — total shown at entry rate.</p></div>
 <h2 id="what-each-tool-actually-is-in-2027">What Each Tool Actually Is in 2027</h2>
+<div class="inbody-network" style="margin:22px 0;padding:14px 16px;border:1px solid #e2e8f0;border-left:3px solid #6366f1;border-radius:8px;background:#f8fafc;font-size:0.95em"><strong>🔗 Also in our network:</strong> <a href="https://devtoolrank.com/comparisons/" rel="noopener">DevToolRank.com</a> <span style="opacity:.7">(developer tool rankings)</span> &middot; <a href="https://automatecompare.com/comparisons/" rel="noopener">AutomateCompare.com</a> <span style="opacity:.7">(automation &amp; workflow tools)</span></div>
 <p>Before the feature breakdown, it helps to understand what each company optimizes for — because that shapes everything else.</p>
 <p><strong>Jotform</strong> is a form builder first. Its core loop is: create a form, share it, collect responses, route that data somewhere. Around that loop it's built Jotform Tables (a spreadsheet-database hybrid), Jotform Approvals (workflow routing), Jotform Sign (e-signatures), Jotform Apps (no-code mini-apps), and a growing set of AI features including AI form generation and AI Agents that can handle customer conversations.</p>
 <p><strong>ClickUp</strong> is a project management platform first. Its core loop is: create tasks, organize them into lists/folders/spaces, track work across views (Kanban, Gantt, calendar, workload), and collaborate. Around that it's built Docs, Whiteboards, Chat, Goals, Dashboards, native time tracking, and ClickUp Brain — its AI assistant for writing, summarizing, and automating work.</p>
@@ -455,6 +456,42 @@ new IntersectionObserver(function(es){es.forEach(function(en){b.classList.toggle
     </div>
 </aside>
 </article>
+        <div class="ai-briefing-capture" style="border:1px solid #2a2a35;border-radius:12px;padding:20px;max-width:520px;margin:28px auto 8px;background:#0f0f14;color:#e8e8ef;">
+  <h3 style="margin:0 0 6px;font-size:18px;">📡 Weekly AI &amp; Compute Briefing</h3>
+  <p style="margin:0 0 12px;font-size:14px;color:#a8a8b8;">
+    Real inference telemetry every Monday: sustained tok/s movers, true $/1M output cost
+    (hidden thinking tokens included), and the hardware deals actually worth buying.
+    No hype, no invented numbers &mdash; unsubscribe anytime.
+  </p>
+  <form id="ai-briefing-form" onsubmit="return aiBriefingSubmit(event)">
+    <input type="hidden" name="site" value="briefing-toolcompare">
+    <!-- honeypot: keep off-screen, humans never fill it -->
+    <input type="text" name="company_website" value="" tabindex="-1" autocomplete="off"
+           style="position:absolute;left:-9999px;" aria-hidden="true">
+    <input type="email" name="email" required placeholder="you@example.com"
+           style="width:100%;padding:10px;border-radius:8px;border:1px solid #3a3a48;background:#15151d;color:#e8e8ef;margin-bottom:10px;box-sizing:border-box;">
+    <button type="submit" style="width:100%;padding:10px;border:0;border-radius:8px;background:#00c2d8;color:#04121a;font-weight:600;cursor:pointer;">
+      Get the Monday briefing
+    </button>
+    <span id="ai-briefing-msg" style="display:block;margin-top:8px;font-size:13px;"></span>
+  </form>
+</div>
+<script>
+function aiBriefingSubmit(e) {
+  e.preventDefault();
+  var f = e.target, msg = f.querySelector('#ai-briefing-msg');
+  var fd = new FormData(f);   // FormData carries the honeypot field; server treats absence as human
+  fetch('https://chipradar.io/api/affiliate/subscribe', {method: 'POST', body: fd})
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      msg.textContent = d.success ? '✓ You're on the list — see you Monday.' : (d.message || 'Signup failed, try again.');
+      msg.style.color = d.success ? '#39d98a' : '#ff7a7a';
+      if (d.success) { f.reset(); document.cookie = 'ai_briefing_subscribed=1; max-age=31536000; path=/'; }
+    })
+    .catch(function(){ msg.textContent = 'Network error — please retry.'; msg.style.color = '#ff7a7a'; });
+  return false;
+}
+</script>
     </main>
 
     <footer class="site-footer">

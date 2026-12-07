@@ -195,6 +195,7 @@
 <p>This comparison breaks down features, pricing, learning curve, and real-world usability so you can figure out which one fits how you actually work — not how a marketing page says you should.</p>
 <div class="verdict-table-wrap"><table class="price-table verdict-table"><thead><tr><th></th><th>Paid plan</th><th>Perpetual license</th></tr></thead><tbody><tr><td>Entry price/mo</td><td>$49.99</td><td>$79.99</td></tr><tr><td>Renewal price/mo</td><td>—</td><td>—</td></tr><tr><td>True 24-month cost</td><td>$1,199.76*</td><td>$1,919.76*</td></tr><tr><td>Our verdict</td><td colspan="2">—</td></tr></tbody></table><p style="font-size:0.85em;color:#64748b;margin:6px 0 0">True 24-month cost = first 12 months at the entry rate, then 12 months at the renewal rate. * Renewal rate not published at time of writing — total shown at entry rate.</p></div>
 <h2 id="quick-verdict">Quick Verdict (If You're in a Hurry)</h2>
+<div class="inbody-network" style="margin:22px 0;padding:14px 16px;border:1px solid #e2e8f0;border-left:3px solid #6366f1;border-radius:8px;background:#f8fafc;font-size:0.95em"><strong>🔗 Also in our network:</strong> <a href="https://devtoolrank.com/comparisons/" rel="noopener">DevToolRank.com</a> <span style="opacity:.7">(developer tool rankings)</span> &middot; <a href="https://automatecompare.com/comparisons/" rel="noopener">AutomateCompare.com</a> <span style="opacity:.7">(automation &amp; workflow tools)</span></div>
 <p><strong>Filmora</strong> wins if you want to publish your first video this weekend and don't care about color grading or advanced audio. <strong>DaVinci Resolve</strong> wins if you're willing to spend a few weeks learning and want a tool you can grow into for years — without paying a cent.</p>
 <p>Now the details.</p>
 <aside class="deal-card"><div class="deal-kicker"><span class="deal-pick">Top Pick</span></div><h4 class="deal-name">Paid plan</h4><ul class="deal-facts"><li>Entry price (listed): <b>$49.99/mo</b></li><li>Renewal rate varies by promo — confirm at checkout</li></ul></aside><h2 id="what-is-wondershare-filmora">What Is Wondershare Filmora?</h2>
@@ -400,6 +401,42 @@
     </div>
 </aside>
 </article>
+        <div class="ai-briefing-capture" style="border:1px solid #2a2a35;border-radius:12px;padding:20px;max-width:520px;margin:28px auto 8px;background:#0f0f14;color:#e8e8ef;">
+  <h3 style="margin:0 0 6px;font-size:18px;">📡 Weekly AI &amp; Compute Briefing</h3>
+  <p style="margin:0 0 12px;font-size:14px;color:#a8a8b8;">
+    Real inference telemetry every Monday: sustained tok/s movers, true $/1M output cost
+    (hidden thinking tokens included), and the hardware deals actually worth buying.
+    No hype, no invented numbers &mdash; unsubscribe anytime.
+  </p>
+  <form id="ai-briefing-form" onsubmit="return aiBriefingSubmit(event)">
+    <input type="hidden" name="site" value="briefing-toolcompare">
+    <!-- honeypot: keep off-screen, humans never fill it -->
+    <input type="text" name="company_website" value="" tabindex="-1" autocomplete="off"
+           style="position:absolute;left:-9999px;" aria-hidden="true">
+    <input type="email" name="email" required placeholder="you@example.com"
+           style="width:100%;padding:10px;border-radius:8px;border:1px solid #3a3a48;background:#15151d;color:#e8e8ef;margin-bottom:10px;box-sizing:border-box;">
+    <button type="submit" style="width:100%;padding:10px;border:0;border-radius:8px;background:#00c2d8;color:#04121a;font-weight:600;cursor:pointer;">
+      Get the Monday briefing
+    </button>
+    <span id="ai-briefing-msg" style="display:block;margin-top:8px;font-size:13px;"></span>
+  </form>
+</div>
+<script>
+function aiBriefingSubmit(e) {
+  e.preventDefault();
+  var f = e.target, msg = f.querySelector('#ai-briefing-msg');
+  var fd = new FormData(f);   // FormData carries the honeypot field; server treats absence as human
+  fetch('https://chipradar.io/api/affiliate/subscribe', {method: 'POST', body: fd})
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      msg.textContent = d.success ? '✓ You're on the list — see you Monday.' : (d.message || 'Signup failed, try again.');
+      msg.style.color = d.success ? '#39d98a' : '#ff7a7a';
+      if (d.success) { f.reset(); document.cookie = 'ai_briefing_subscribed=1; max-age=31536000; path=/'; }
+    })
+    .catch(function(){ msg.textContent = 'Network error — please retry.'; msg.style.color = '#ff7a7a'; });
+  return false;
+}
+</script>
     </main>
 
     <footer class="site-footer">
