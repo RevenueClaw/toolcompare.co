@@ -1144,3 +1144,8 @@ td .ra1-badge { white-space: normal; }
     .tcm-opt { width: 100%; text-align: left; }
     .ra3-banner { padding: 14px; }
 }
+
+/* Audit additions: top affiliate disclosure + prices-checked line */
+.affiliate-disclosure.top-disclosure { font-size:0.9em; color:var(--fg-secondary); margin:12px 0; padding:10px 14px; background:var(--affiliate-bg); border-left:3px solid var(--affiliate-border); border-radius:4px; }
+.page-home .hero .affiliate-disclosure { margin-top:12px; }
+p.prices-checked { font-size:0.85em; color:var(--muted); margin:8px 0 18px; font-style:italic; }
