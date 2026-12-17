@@ -16,6 +16,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://ahrefs.com/?subId1=toolcompare"
   },
+  "airparser": {
+    "k": "subId2",
+    "u": "https://airparser.com?via=Wb49JIibVPHU&subId1=toolcompare"
+  },
   "bluehost-basic": {
     "k": "subId2",
     "u": "https://www.bluehost.com/?subId1=toolcompare"
@@ -179,6 +183,10 @@ const MERCHANTS = {
   "parallels-standard": {
     "k": "subId2",
     "u": "https://www.parallels.com/?subId1=toolcompare"
+  },
+  "partnero": {
+    "k": "subId2",
+    "u": "https://www.partnero.com?aff=FzoOyIXL1UC0&subId1=toolcompare"
   },
   "perplexity": {
     "k": "subId2",
