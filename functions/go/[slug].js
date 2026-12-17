@@ -20,6 +20,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://airparser.com?via=Wb49JIibVPHU&subId1=toolcompare"
   },
+  "docparser": {
+    "k": "subId2",
+    "u": "https://docparser.com/?ref=nvlye&subId1=toolcompare"
+  },
   "bluehost-basic": {
     "k": "subId2",
     "u": "https://www.bluehost.com/?subId1=toolcompare"
