@@ -312,6 +312,21 @@ export async function onRequest(context) {
   }
   if (!page) page = "direct";
 
+  // Fire-and-forget click log (never blocks the redirect).
+  context.waitUntil(
+    fetch("https://chipradar.io/api/go/click", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        site: SITE,
+        slug: slug,
+        page: page,
+        referer: request.headers.get("Referer") || "",
+        ua: request.headers.get("User-Agent") || ""
+      }),
+    }).catch(() => {})
+  );
+
   const entry = MERCHANTS[slug];
   if (!entry) return Response.redirect("https://" + SITE + "/", 302);
 
