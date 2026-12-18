@@ -22,7 +22,7 @@ const MERCHANTS = {
   },
   "bluehost-basic": {
     "k": "subId2",
-    "u": "https://www.bluehost.com/?subId1=toolcompare"
+    "u": "https://bluehost.sjv.io/c/7203256/795082/11352?subId1=toolcompare"
   },
   "buffer": {
     "k": "subId2",
@@ -50,7 +50,7 @@ const MERCHANTS = {
   },
   "clickup-unlimited": {
     "k": "subId2",
-    "u": "https://clickup.com/?subId1=toolcompare"
+    "u": "https://clickup.com/?fp_ref=revenueclaw&subId1=toolcompare"
   },
   "clipchamp": {
     "k": "subId2",
@@ -69,8 +69,8 @@ const MERCHANTS = {
     "u": "https://www.tkqlhce.com/click-101934431-15736972?sid1=toolcompare"
   },
   "elementor-hosting": {
-    "k": "subId2",
-    "u": "https://elementor.com/wordpress-hosting/?subId1=toolcompare"
+    "k": "sid2",
+    "u": "https://www.tkqlhce.com/click-101934431-15736972?sid1=toolcompare"
   },
   "expressvpn": {
     "k": "subId2",
@@ -110,7 +110,7 @@ const MERCHANTS = {
   },
   "inmotion-core": {
     "k": "subId2",
-    "u": "https://www.inmotionhosting.com/?subId1=toolcompare"
+    "u": "https://partners.inmotionhosting.com/c/7203256/260033/4222?p_prod=any&subId1=toolcompare"
   },
   "inmotion-hosting": {
     "k": "subId2",
@@ -118,11 +118,11 @@ const MERCHANTS = {
   },
   "inmotion-launch": {
     "k": "subId2",
-    "u": "https://www.inmotionhosting.com/?subId1=toolcompare"
+    "u": "https://partners.inmotionhosting.com/c/7203256/260033/4222?p_prod=any&subId1=toolcompare"
   },
   "inmotion-wp-core": {
     "k": "subId2",
-    "u": "https://www.inmotionhosting.com/?subId1=toolcompare"
+    "u": "https://partners.inmotionhosting.com/c/7203256/260033/4222?p_prod=any&subId1=toolcompare"
   },
   "intercom": {
     "k": "subId2",
@@ -138,7 +138,7 @@ const MERCHANTS = {
   },
   "jasper-ai": {
     "k": "subId2",
-    "u": "https://www.jasper.ai/?subId1=toolcompare"
+    "u": "https://jasper.ai/?ref=revenueclaw&subId1=toolcompare"
   },
   "kapwing": {
     "k": "subId2",
@@ -158,7 +158,7 @@ const MERCHANTS = {
   },
   "makecore": {
     "k": "subId2",
-    "u": "https://www.make.com/?subId1=toolcompare"
+    "u": "https://www.make.com/en/register?pc=shaynesailab&subId1=toolcompare"
   },
   "metricool": {
     "k": "subId2",
@@ -166,15 +166,15 @@ const MERCHANTS = {
   },
   "moz-pro": {
     "k": "subId2",
-    "u": "https://moz.com/?subId1=toolcompare"
+    "u": "https://moz.pxf.io/c/7203256/2101530/26520?subId1=toolcompare"
   },
   "nordpass": {
     "k": "sid2",
     "u": "https://www.jdoqocy.com/click-101934431-17262576-1773780356000?sid1=toolcompare"
   },
   "nordpass-premium": {
-    "k": "subId2",
-    "u": "https://nordpass.com/?subId1=toolcompare"
+    "k": "sid2",
+    "u": "https://www.jdoqocy.com/click-101934431-17262576-1773780356000?sid1=toolcompare"
   },
   "nordvpn": {
     "k": "subId2",
@@ -182,7 +182,7 @@ const MERCHANTS = {
   },
   "nordvpn-basic": {
     "k": "subId2",
-    "u": "https://nordvpn.com/?subId1=toolcompare"
+    "u": "https://nordvpn.sjv.io/c/7203256/417838/7452?subId1=toolcompare"
   },
   "notion": {
     "k": "subId2",
@@ -194,7 +194,7 @@ const MERCHANTS = {
   },
   "parallels-standard": {
     "k": "subId2",
-    "u": "https://www.parallels.com/?subId1=toolcompare"
+    "u": "https://parallels.sjv.io/c/7203256/1081277/13842?subId1=toolcompare"
   },
   "partnero": {
     "k": "subId2",
@@ -238,15 +238,15 @@ const MERCHANTS = {
   },
   "siteground-growbig": {
     "k": "subId2",
-    "u": "https://www.siteground.com/?subId1=toolcompare"
+    "u": "https://www.siteground.com/index.htm?afcode=fe3e691fb28a93af4528bdd80f1ef69c&subId1=toolcompare"
   },
   "siteground-startup": {
     "k": "subId2",
-    "u": "https://www.siteground.com/?subId1=toolcompare"
+    "u": "https://www.siteground.com/index.htm?afcode=fe3e691fb28a93af4528bdd80f1ef69c&subId1=toolcompare"
   },
   "sitegroundgrowbig": {
     "k": "subId2",
-    "u": "https://www.siteground.com/?subId1=toolcompare"
+    "u": "https://www.siteground.com/index.htm?afcode=fe3e691fb28a93af4528bdd80f1ef69c&subId1=toolcompare"
   },
   "socialbee": {
     "k": "subId2",
@@ -265,12 +265,12 @@ const MERCHANTS = {
     "u": "https://www.anrdoezrs.net/click-101934431-17288954-1778534092000?sid1=toolcompare"
   },
   "surfshark-starter": {
-    "k": "subId2",
-    "u": "https://surfshark.com/?subId1=toolcompare"
+    "k": "sid2",
+    "u": "https://www.anrdoezrs.net/click-101934431-17288954-1778534092000?sid1=toolcompare"
   },
   "surfshark24months": {
-    "k": "subId2",
-    "u": "https://surfshark.com/?subId1=toolcompare"
+    "k": "sid2",
+    "u": "https://www.anrdoezrs.net/click-101934431-17288954-1778534092000?sid1=toolcompare"
   },
   "synthesia": {
     "k": "subId2",
@@ -278,7 +278,7 @@ const MERCHANTS = {
   },
   "winzip-mac-10": {
     "k": "subId2",
-    "u": "https://www.winzip.com/?subId1=toolcompare"
+    "u": "https://winzip.sjv.io/c/7203256/1731378/20120?subId1=toolcompare"
   },
   "wondershare": {
     "k": "sid2",
