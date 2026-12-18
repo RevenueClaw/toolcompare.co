@@ -1147,72 +1147,59 @@ td .ra1-badge { white-space: normal; }
 
 /* Back-Office Hub Featured Block (2026-12-18) */
 .featured-hub {
-    background: linear-gradient(135deg, #f0f4ff 0%, #faf5ff 100%);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 32px;
-    margin: 32px 0;
-}
-.featured-hub h2 {
-    font-size: 1.5em;
-    margin-bottom: 6px;
-    color: var(--fg);
-}
-.featured-hub .hub-subtitle {
-    color: var(--fg-secondary);
-    margin-bottom: 24px;
-    font-size: 0.95em;
-}
-.hub-grid {
-    display: grid;
-    gap: 24px;
-}
-.hub-grid.cols-3 {
-    grid-template-columns: repeat(3, 1fr);
-}
-.hub-card {
     background: var(--card-bg);
     border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 20px;
+    border-radius: 16px;
+    padding: 36px;
+    margin: 32px 0;
+    box-shadow: 0 2px 14px rgba(26,26,46,.04);
 }
-.hub-card.hub-pillar {
-    border-left: 4px solid var(--accent);
+.hub-head { margin-bottom: 26px; }
+.hub-eyebrow {
+    display: inline-block;
+    font-size: .72em; font-weight: 800; letter-spacing: .09em; text-transform: uppercase;
+    color: var(--accent); background: var(--accent-light);
+    padding: 5px 11px; border-radius: 999px; margin-bottom: 14px;
 }
-.hub-card h3 {
-    font-size: 1.05em;
-    margin-bottom: 10px;
-    line-height: 1.4;
+.featured-hub h2 { font-size: 1.75em; margin: 0 0 10px; letter-spacing: -.015em; color: var(--fg); }
+.hub-lede { color: var(--fg-secondary); font-size: 1.02em; line-height: 1.6; max-width: 640px; margin: 0; }
+.hub-hero {
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    background: var(--accent-gradient); color: #fff;
+    border-radius: 12px; padding: 26px 30px; margin-bottom: 18px;
+    text-decoration: none; transition: transform .15s, box-shadow .15s;
 }
-.hub-card h3 a {
-    color: var(--fg);
-    font-weight: 700;
+.hub-hero:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(37,99,235,.28); text-decoration: none; }
+.hub-hero-tag {
+    display: inline-block; font-size: .68em; font-weight: 800; letter-spacing: .09em; text-transform: uppercase;
+    background: rgba(255,255,255,.22); padding: 4px 10px; border-radius: 999px; margin-bottom: 12px;
 }
-.hub-card h3 a:hover {
-    color: var(--accent);
+.hub-hero h3 { color: #fff; font-size: 1.3em; margin: 0 0 7px; }
+.hub-hero p { color: rgba(255,255,255,.92); font-size: .92em; line-height: 1.5; margin: 0; max-width: 560px; }
+.hub-hero-cta {
+    flex: none; white-space: nowrap; font-weight: 700; font-size: .92em;
+    background: #fff; color: var(--accent-dark); padding: 12px 20px; border-radius: 9px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
 }
-.hub-card p {
-    color: var(--fg-secondary);
-    font-size: 0.88em;
-    line-height: 1.55;
+.hub-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 22px; }
+.hub-card {
+    display: block; background: var(--bg); border: 1px solid var(--border);
+    border-radius: 11px; padding: 20px; text-decoration: none;
+    transition: box-shadow .2s, transform .15s, border-color .2s;
 }
-.hub-card ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
+.hub-card:hover { box-shadow: 0 6px 20px rgba(0,0,0,.07); transform: translateY(-2px); border-color: var(--accent); text-decoration: none; }
+.hub-card-ico { font-size: 1.5em; display: block; margin-bottom: 10px; }
+.hub-card h4 { font-size: 1.02em; margin: 0 0 5px; color: var(--fg); }
+.hub-card p { font-size: .86em; color: var(--fg-secondary); line-height: 1.5; margin: 0; }
+.hub-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.hub-links-label { font-size: .76em; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+.hub-links a {
+    font-size: .85em; color: var(--fg-secondary); border: 1px solid var(--border);
+    border-radius: 999px; padding: 6px 13px; text-decoration: none; transition: all .15s;
 }
-.hub-card ul li {
-    margin-bottom: 8px;
-    font-size: 0.9em;
-}
-.hub-card ul li a {
-    color: var(--accent);
-}
-.hub-card ul li a:hover {
-    text-decoration: underline;
-}
+.hub-links a:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-light); text-decoration: none; }
 @media (max-width: 768px) {
-    .hub-grid.cols-3 {
-        grid-template-columns: 1fr;
-    }
+    .featured-hub { padding: 24px; }
+    .hub-cards { grid-template-columns: 1fr; }
+    .hub-hero { flex-direction: column; align-items: flex-start; gap: 16px; }
 }
