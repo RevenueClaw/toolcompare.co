@@ -89,8 +89,8 @@ const MERCHANTS = {
     "u": "https://fireflies.ai/?subId1=toolcompare"
   },
   "gearup-booster": {
-    "k": "subId2",
-    "u": "https://gearupbooster.com/?subId1=toolcompare"
+    "k": "sid2",
+    "u": "https://www.jdoqocy.com/click-101934431-17255582?sid1=toolcompare"
   },
   "gemini": {
     "k": "subId2",
