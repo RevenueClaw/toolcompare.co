@@ -1206,3 +1206,9 @@ td .ra1-badge { white-space: normal; }
     .hub-cards { grid-template-columns: 1fr; }
     .hub-hero { flex-direction: column; align-items: flex-start; gap: 16px; }
 }
+
+
+/* site=toolcompare — B2B SaaS editorial: sans headings, squared verdict cards */
+.site-toolcompare{font-family:'Inter',system-ui,-apple-system,sans-serif;}
+.site-toolcompare h1,.site-toolcompare h2,.site-toolcompare h3{font-family:'Inter',system-ui,sans-serif;letter-spacing:-.01em;}
+.site-toolcompare .verdict-table-wrap{border-radius:6px;border:1px solid #dbe3f0;padding:18px 18px 6px;background:#f8fafc;}
