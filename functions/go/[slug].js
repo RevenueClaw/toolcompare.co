@@ -144,6 +144,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://www.kapwing.com/?via=revenueclaw&subId1=toolcompare"
   },
+  "kinsta": {
+    "k": "subId2",
+    "u": "https://kinsta.com/?kaid=DHTFODRGYGSO&subId1=toolcompare"
+  },
   "later": {
     "k": "subId2",
     "u": "https://later.com/?subId1=toolcompare"
@@ -151,6 +155,10 @@ const MERCHANTS = {
   "lumen5": {
     "k": "subId2",
     "u": "https://lumen5.com/?via=revenueclaw&subId1=toolcompare"
+  },
+  "mailerlite": {
+    "k": "subId2",
+    "u": "https://www.mailerlite.com/?linkId=lp_773897&sourceId=revenue-claw&tenantId=mailerlite&subId1=toolcompare"
   },
   "make": {
     "k": "subId2",
@@ -283,6 +291,10 @@ const MERCHANTS = {
   "wondershare": {
     "k": "sid2",
     "u": "https://www.dpbolvw.net/click-101934431-10890849?sid1=toolcompare"
+  },
+  "writesonic": {
+    "k": "subId2",
+    "u": "https://writesonic.com/?ref=revenueclaw&subId1=toolcompare"
   },
   "xero": {
     "k": "subId2",
