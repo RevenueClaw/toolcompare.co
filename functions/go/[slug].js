@@ -64,6 +64,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://docparser.com/?ref=nvlye&subId1=toolcompare"
   },
+  "domain.com": {
+    "k": "subId2",
+    "u": "https://domain.mno8.net/c/7203256/577846/9560?subId1=toolcompare"
+  },
   "elementor": {
     "k": "sid2",
     "u": "https://www.tkqlhce.com/click-101934431-15736972?sid1=toolcompare"
