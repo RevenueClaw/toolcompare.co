@@ -128,6 +128,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://partners.inmotionhosting.com/c/7203256/260033/4222?p_prod=any&subId1=toolcompare"
   },
+  "intego": {
+    "k": "sid2",
+    "u": "https://www.kqzyfj.com/click-101934431-15733644?sid1=toolcompare"
+  },
   "intercom": {
     "k": "subId2",
     "u": "https://www.intercom.com/?via=revenueclaw&subId1=toolcompare"
