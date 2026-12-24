@@ -46,11 +46,11 @@ const MERCHANTS = {
   },
   "clickup": {
     "k": "subId2",
-    "u": "https://clickup.com/?fp_ref=revenueclaw&subId1=toolcompare"
+    "u": "https://clickup.com/pricing/?fp_ref=revenueclaw&subId1=toolcompare"
   },
   "clickup-unlimited": {
     "k": "subId2",
-    "u": "https://clickup.com/?fp_ref=revenueclaw&subId1=toolcompare"
+    "u": "https://clickup.com/pricing/?fp_ref=revenueclaw&subId1=toolcompare"
   },
   "clipchamp": {
     "k": "subId2",
@@ -62,11 +62,7 @@ const MERCHANTS = {
   },
   "docparser": {
     "k": "subId2",
-    "u": "https://docparser.com/?ref=nvlye&subId1=toolcompare"
-  },
-  "domain.com": {
-    "k": "subId2",
-    "u": "https://domain.mno8.net/c/7203256/577846/9560?subId1=toolcompare"
+    "u": "https://docparser.com/pricing/?ref=nvlye&subId1=toolcompare"
   },
   "elementor": {
     "k": "sid2",
@@ -134,7 +130,7 @@ const MERCHANTS = {
   },
   "intercom": {
     "k": "subId2",
-    "u": "https://www.intercom.com/?via=revenueclaw&subId1=toolcompare"
+    "u": "https://www.intercom.com/pricing?via=revenueclaw&subId1=toolcompare"
   },
   "invideo": {
     "k": "subId2",
@@ -142,11 +138,11 @@ const MERCHANTS = {
   },
   "jasper": {
     "k": "subId2",
-    "u": "https://jasper.ai/?ref=revenueclaw&subId1=toolcompare"
+    "u": "https://www.jasper.ai/pricing?ref=revenueclaw&subId1=toolcompare"
   },
   "jasper-ai": {
     "k": "subId2",
-    "u": "https://jasper.ai/?ref=revenueclaw&subId1=toolcompare"
+    "u": "https://www.jasper.ai/pricing?ref=revenueclaw&subId1=toolcompare"
   },
   "kapwing": {
     "k": "subId2",
@@ -166,7 +162,7 @@ const MERCHANTS = {
   },
   "mailerlite": {
     "k": "subId2",
-    "u": "https://www.mailerlite.com/?linkId=lp_773897&sourceId=revenue-claw&tenantId=mailerlite&subId1=toolcompare"
+    "u": "https://www.mailerlite.com/pricing?linkId=lp_773897&sourceId=revenue-claw&tenantId=mailerlite&subId1=toolcompare"
   },
   "make": {
     "k": "subId2",
@@ -226,7 +222,7 @@ const MERCHANTS = {
   },
   "pictory": {
     "k": "subId2",
-    "u": "https://pictory.ai/?ref=revenueclaw&subId1=toolcompare"
+    "u": "https://pictory.ai/pricing/?ref=revenueclaw&subId1=toolcompare"
   },
   "pika": {
     "k": "subId2",
@@ -246,7 +242,7 @@ const MERCHANTS = {
   },
   "semrush": {
     "k": "subId2",
-    "u": "https://semrush.com/?ref=revenueclaw&subId1=toolcompare"
+    "u": "https://www.semrush.com/pricing/?ref=revenueclaw&subId1=toolcompare"
   },
   "siteground": {
     "k": "subId2",
@@ -290,7 +286,7 @@ const MERCHANTS = {
   },
   "synthesia": {
     "k": "subId2",
-    "u": "https://www.synthesia.io/?via=revenueclaw&subId1=toolcompare"
+    "u": "https://www.synthesia.io/pricing?via=revenueclaw&subId1=toolcompare"
   },
   "winzip-mac-10": {
     "k": "subId2",
@@ -302,7 +298,7 @@ const MERCHANTS = {
   },
   "writesonic": {
     "k": "subId2",
-    "u": "https://writesonic.com/?ref=revenueclaw&subId1=toolcompare"
+    "u": "https://writesonic.com/pricing?ref=revenueclaw&subId1=toolcompare"
   },
   "xero": {
     "k": "subId2",
