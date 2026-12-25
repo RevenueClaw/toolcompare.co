@@ -86,17 +86,9 @@
         <article class="standalone-page">
     <h1>Press & Media</h1>
     
-    <p><em>Media &amp; partnership inquiries: <a href="mailto:hello@toolcompare.co">hello@toolcompare.co</a> — replies within 2 business days. Brand assets and unpublished data cuts available on request.</em></p>
+    <p><em>Media &amp; partnership inquiries: <a href="mailto:support@toolcompare.co">support@toolcompare.co</a> — replies within 2 business days. Brand assets and unpublished data cuts available on request.</em></p>
     <h2>About Tool Compare</h2>
-    <p>Tool Compare (<a href="https://toolcompare.co">toolcompare.co</a>) is an independent software comparison and review site operated by <strong>Shayne's AI Lab</strong> — a founder-led editorial lab. Every review is compiled from vendor documentation, official pricing pages, and verified user-review platforms; every price in our tables was transcribed from the vendor's official pricing page on a recorded verification date.</p>
-    <h2>The comparison network</h2>
-    <p>Shayne's AI Lab runs a family of independent sites:</p>
-    <ul>
-        <li><strong><a href="https://toolcompare.co">toolcompare.co</a></strong> — business SaaS: CRM, help desks, hosting, VPN, SEO suites</li>
-        <li><strong><a href="https://devtoolrank.com">devtoolrank.com</a></strong> — developer tooling: monitoring, serverless databases, container runtimes</li>
-        <li><strong><a href="https://automatecompare.com">automatecompare.com</a></strong> — automation platforms: workflow builders, forms, scheduling</li>
-        <li><strong><a href="https://chipradar.io">chipradar.io</a></strong> — live single-board &amp; AI-hardware price tracking with cloud-vs-local LLM cost telemetry</li>
-    </ul>
+    <p>Tool Compare (<a href="https://toolcompare.co">toolcompare.co</a>) is an independent software comparison and review site written and maintained by a founder-led editorial team led by <strong>Shayne</strong>. Every review is compiled from vendor documentation, official pricing pages, and verified user-review platforms; every price in our tables was transcribed from the vendor's official pricing page on a recorded verification date.</p>
     <h2>What makes our coverage different</h2>
     <ul>
         <li>No generated or guessed pricing — figures trace to official vendor pages, re-verified on a quarterly cycle.</li>
@@ -104,7 +96,7 @@
         <li>Ranking criteria are public: see <a href="/methodology/">our methodology</a>. Affiliate relationships never influence placement.</li>
     </ul>
     <h2>Boilerplate</h2>
-    <p>Shayne's AI Lab is an independent editorial lab publishing evidence-based comparisons of business, developer, and automation software. Its sites evaluate tools against vendor documentation and verified user feedback, and verify every listed price against official vendor pages. Media contact: <a href="mailto:hello@toolcompare.co">hello@toolcompare.co</a>.</p>
+    <p>Tool Compare is an independent editorial site publishing evidence-based comparisons. It evaluates tools against vendor documentation and verified user feedback, and verifies every listed price against official vendor pages. Media contact: <a href="mailto:support@toolcompare.co">support@toolcompare.co</a>.</p>
 
 </article>
         
@@ -127,7 +119,7 @@
                     var f = e.target, msg = document.getElementById('nl-msg');
                     var d = new FormData(f);
                     d.set('site', f.querySelector('input[name=site]').value);
-                    fetch('https://chipradar.io/api/affiliate/subscribe', { method: 'POST', body: d })
+                    fetch('/api/affiliate/subscribe', { method: 'POST', body: d })
                         .then(function(r) { return r.json(); })
                         .then(function(j) {
                             msg.textContent = j.success ? 'Subscribed! Watch your inbox.' : 'Something went wrong - please try again later.';

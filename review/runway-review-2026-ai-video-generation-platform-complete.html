@@ -192,7 +192,7 @@ if(b){b.addEventListener('click',calc)}
 <script>
 (function(){var done=false;document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('rcalc-review-runway-review-2026-ai-video-generation-pl-capbtn');if(!b||done)return;done=true;b.addEventListener('click',function(){var m=document.getElementById('rcalc-review-runway-review-2026-ai-video-generation-pl-capmail'),n=document.getElementById('rcalc-review-runway-review-2026-ai-video-generation-pl-capnote');
 if(!m.value||m.value.indexOf('@')<1){n.textContent='enter a valid email';return;}
-fetch('https://chipradar.io/api/affiliate/subscribe',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'email='+encodeURIComponent(m.value)+'&site=toolcompare'})
+fetch('/api/affiliate/subscribe',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'email='+encodeURIComponent(m.value)+'&site=toolcompare'})
 .then(function(r){return r.json();}).then(function(j){n.textContent=j&&j.success?'✅ breakdown + alerts on the way — check your inbox':'⚠ '+((j&&j.message)||'try again');}).catch(function(){n.textContent='⚠ network error';});});});})();
 </script></div>
 <h2 id="runway-review-2027-ai-video-generation-platform-complete-walkthrough"><a href="https://runwayml.com/?via=revenueclaw" rel="nofollow sponsored">Runway</a> Review 2027: AI Video Generation Platform Complete Walkthrough</h2>
@@ -291,7 +291,7 @@ fetch('https://chipradar.io/api/affiliate/subscribe',{method:'POST',headers:{'Co
                     var f = e.target, msg = document.getElementById('nl-msg');
                     var d = new FormData(f);
                     d.set('site', f.querySelector('input[name=site]').value);
-                    fetch('https://chipradar.io/api/affiliate/subscribe', { method: 'POST', body: d })
+                    fetch('/api/affiliate/subscribe', { method: 'POST', body: d })
                         .then(function(r) { return r.json(); })
                         .then(function(j) {
                             msg.textContent = j.success ? 'Subscribed! Watch your inbox.' : 'Something went wrong - please try again later.';

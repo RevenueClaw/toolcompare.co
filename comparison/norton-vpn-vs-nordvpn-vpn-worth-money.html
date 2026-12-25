@@ -242,7 +242,7 @@
                     var f = e.target, msg = document.getElementById('nl-msg');
                     var d = new FormData(f);
                     d.set('site', f.querySelector('input[name=site]').value);
-                    fetch('https://chipradar.io/api/affiliate/subscribe', { method: 'POST', body: d })
+                    fetch('/api/affiliate/subscribe', { method: 'POST', body: d })
                         .then(function(r) { return r.json(); })
                         .then(function(j) {
                             msg.textContent = j.success ? 'Subscribed! Watch your inbox.' : 'Something went wrong - please try again later.';

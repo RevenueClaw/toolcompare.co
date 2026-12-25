@@ -283,7 +283,7 @@ if(b){b.addEventListener('click',calc)}
 <script>
 (function(){var done=false;document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('rcalc-comparison-chatgpt-vs-claude-vs-gemini-ai-assist-capbtn');if(!b||done)return;done=true;b.addEventListener('click',function(){var m=document.getElementById('rcalc-comparison-chatgpt-vs-claude-vs-gemini-ai-assist-capmail'),n=document.getElementById('rcalc-comparison-chatgpt-vs-claude-vs-gemini-ai-assist-capnote');
 if(!m.value||m.value.indexOf('@')<1){n.textContent='enter a valid email';return;}
-fetch('https://chipradar.io/api/affiliate/subscribe',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'email='+encodeURIComponent(m.value)+'&site=toolcompare'})
+fetch('/api/affiliate/subscribe',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'email='+encodeURIComponent(m.value)+'&site=toolcompare'})
 .then(function(r){return r.json();}).then(function(j){n.textContent=j&&j.success?'✅ breakdown + alerts on the way — check your inbox':'⚠ '+((j&&j.message)||'try again');}).catch(function(){n.textContent='⚠ network error';});});});})();
 </script></div>
 <aside class="deal-card"><div class="deal-kicker"><span class="deal-pick">Top Pick</span></div><h4 class="deal-name">Entry paid plan</h4><ul class="deal-facts"><li>Entry price (listed): <b>$20.00/mo</b></li><li>Renewal rate varies by promo — confirm at checkout</li></ul></aside>
@@ -490,7 +490,7 @@ fetch('https://chipradar.io/api/affiliate/subscribe',{method:'POST',headers:{'Co
                     var f = e.target, msg = document.getElementById('nl-msg');
                     var d = new FormData(f);
                     d.set('site', f.querySelector('input[name=site]').value);
-                    fetch('https://chipradar.io/api/affiliate/subscribe', { method: 'POST', body: d })
+                    fetch('/api/affiliate/subscribe', { method: 'POST', body: d })
                         .then(function(r) { return r.json(); })
                         .then(function(j) {
                             msg.textContent = j.success ? 'Subscribed! Watch your inbox.' : 'Something went wrong - please try again later.';

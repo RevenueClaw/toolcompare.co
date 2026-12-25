@@ -1,7 +1,8 @@
 {
   "version": 1,
   "include": [
-    "/go/*"
+    "/go/*",
+    "/api/*"
   ],
   "exclude": []
 }

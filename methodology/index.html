@@ -86,7 +86,7 @@
         <article class="standalone-page">
     <h1>Methodology — How We Evaluate & Verify Live Pricing</h1>
     
-    <p><em>How Tool Compare evaluates software and keeps pricing accurate. Last updated December 2026. This methodology applies across every Shayne's AI Lab comparison site.</em></p>
+    <p><em>How Tool Compare evaluates software and keeps pricing accurate. Last updated December 2026. This methodology applies to every review and comparison published on Tool Compare.</em></p>
     <h2>1. Live pricing verification (SHA-256 change detection)</h2>
     <ul>
         <li>Every figure in a pricing table comes from the vendor's official public pricing page on a recorded verification date — never from memory, resellers, or generated text.</li>
@@ -105,7 +105,7 @@
     <ul>
         <li>Rankings are set by the rubric before affiliate relationships are considered; commission rates never influence position, and no slot is for sale.</li>
         <li>Outbound links route through disclosed affiliate programs (Impact.com, CJ Affiliate, Amazon Associates) and the footer of every page says so.</li>
-        <li>Corrections: email <a href="mailto:hello@toolcompare.co">hello@toolcompare.co</a> — material fixes are dated and noted on the article.</li>
+        <li>Corrections: email <a href="mailto:support@toolcompare.co">support@toolcompare.co</a> — material fixes are dated and noted on the article.</li>
     </ul>
     <h2>4. Update cadence</h2>
     <p>Published comparisons are revisited at least quarterly and immediately whenever the change watcher flags a price, plan, or feature shift.</p>
@@ -131,7 +131,7 @@
                     var f = e.target, msg = document.getElementById('nl-msg');
                     var d = new FormData(f);
                     d.set('site', f.querySelector('input[name=site]').value);
-                    fetch('https://chipradar.io/api/affiliate/subscribe', { method: 'POST', body: d })
+                    fetch('/api/affiliate/subscribe', { method: 'POST', body: d })
                         .then(function(r) { return r.json(); })
                         .then(function(j) {
                             msg.textContent = j.success ? 'Subscribed! Watch your inbox.' : 'Something went wrong - please try again later.';

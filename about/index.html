@@ -88,7 +88,7 @@
     <article class="about-page">
 <h1>About Tool Compare</h1>
 <p>Honest reviews of the tools that actually save you time</p>
-<p>Tool Compare is written and maintained by the founder-led editorial team at <strong>Shayne's AI Lab</strong>, which also operates <a href="https://toolcompare.co">toolcompare.co</a>, <a href="https://devtoolrank.com">devtoolrank.com</a> and <a href="https://automatecompare.com">automatecompare.com</a>. Press &amp; corrections: <a href="mailto:hello@toolcompare.co">hello@toolcompare.co</a>.</p>
+<p>Tool Compare is written and maintained by <strong>Shayne</strong>, founder and editor. Press &amp; corrections: <a href="mailto:support@toolcompare.co">support@toolcompare.co</a>.</p>
 
 <div class="value-prop">
     <h3>Our Promise to You</h3>
@@ -129,7 +129,7 @@
                     var f = e.target, msg = document.getElementById('nl-msg');
                     var d = new FormData(f);
                     d.set('site', f.querySelector('input[name=site]').value);
-                    fetch('https://chipradar.io/api/affiliate/subscribe', { method: 'POST', body: d })
+                    fetch('/api/affiliate/subscribe', { method: 'POST', body: d })
                         .then(function(r) { return r.json(); })
                         .then(function(j) {
                             msg.textContent = j.success ? 'Subscribed! Watch your inbox.' : 'Something went wrong - please try again later.';
