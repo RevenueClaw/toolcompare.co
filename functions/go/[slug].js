@@ -20,6 +20,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://airparser.com?via=Wb49JIibVPHU&subId1=toolcompare"
   },
+  "bluehost": {
+    "k": "subId2",
+    "u": "https://bluehost.sjv.io/c/7203256/795082/11352?subId1=toolcompare"
+  },
   "bluehost-basic": {
     "k": "subId2",
     "u": "https://bluehost.sjv.io/c/7203256/795082/11352?subId1=toolcompare"
@@ -64,6 +68,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://docparser.com/pricing/?ref=nvlye&subId1=toolcompare"
   },
+  "domain": {
+    "k": "subId2",
+    "u": "https://domain.mno8.net/c/7203256/577846/9560?subId1=toolcompare"
+  },
   "elementor": {
     "k": "sid2",
     "u": "https://www.tkqlhce.com/click-101934431-15736972?sid1=toolcompare"
@@ -103,6 +111,10 @@ const MERCHANTS = {
   "heygen": {
     "k": "subId2",
     "u": "https://www.heygen.com/?via=revenueclaw&subId1=toolcompare"
+  },
+  "hostinger": {
+    "k": "subId2",
+    "u": "https://www.hostinger.com/pricing?ref=revenueclaw&subId1=toolcompare"
   },
   "icevpn": {
     "k": "subId2",
@@ -179,6 +191,10 @@ const MERCHANTS = {
   "moz-pro": {
     "k": "subId2",
     "u": "https://moz.pxf.io/c/7203256/2101530/26520?subId1=toolcompare"
+  },
+  "namecheap": {
+    "k": "subId2",
+    "u": "https://namecheap.pxf.io/c/7203256/386170/5618?subId1=toolcompare"
   },
   "nordpass": {
     "k": "sid2",
@@ -260,6 +276,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://www.siteground.com/index.htm?afcode=fe3e691fb28a93af4528bdd80f1ef69c&subId1=toolcompare"
   },
+  "slack": {
+    "k": "subId2",
+    "u": "https://slack.pxf.io/c/7203256/3887205/52501?subId1=toolcompare"
+  },
   "socialbee": {
     "k": "subId2",
     "u": "https://socialbee.com/?subId1=toolcompare"
@@ -288,6 +308,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://www.synthesia.io/pricing?via=revenueclaw&subId1=toolcompare"
   },
+  "tidio": {
+    "k": "subId2",
+    "u": "https://www.tidio.com/pricing/?ref=revenueclaw&subId1=toolcompare"
+  },
   "winzip-mac-10": {
     "k": "subId2",
     "u": "https://winzip.sjv.io/c/7203256/1731378/20120?subId1=toolcompare"
@@ -307,6 +331,10 @@ const MERCHANTS = {
   "zapier": {
     "k": "subId2",
     "u": "https://zapier.com/?subId1=toolcompare"
+  },
+  "zendesk": {
+    "k": "subId2",
+    "u": "https://www.zendesk.com/?ref=revenueclaw&subId1=toolcompare"
   }
 };
 
